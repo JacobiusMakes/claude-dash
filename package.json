@@ -1,0 +1,11 @@
+{
+  "name": "claude-dash",
+  "version": "1.0.0",
+  "description": "Beautiful web dashboard for monitoring all your Claude Code sessions, costs, and activity",
+  "type": "module",
+  "bin": { "claude-dash": "./bin/cli.js" },
+  "keywords": ["claude", "claude-code", "dashboard", "monitoring", "sessions", "costs"],
+  "author": "JacobiusMakes",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/JacobiusMakes/claude-dash" }
+}
